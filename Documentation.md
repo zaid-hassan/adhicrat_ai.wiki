@@ -75,4 +75,4 @@ Refer to the **README** for:
 - **Voice command execution** for hands-free task management.
 
 ## License
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** - see the [LICENSE](https://github.com/zaid-hassan/adhicrat_ai/blob/main/LICENSE) file for details.
