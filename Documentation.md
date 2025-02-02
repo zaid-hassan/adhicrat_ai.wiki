@@ -73,7 +73,6 @@ Refer to the **README** for:
 - **Multi-language support** beyond Hindi-English.
 - **AI-powered summarization** for long bureaucratic documents.
 - **Voice command execution** for hands-free task management.
-- **Dark mode UI** for improved accessibility.
 
 ## License
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
